@@ -2,7 +2,7 @@ Welcome to the B-B-CASINO wiki!
 
 La idea que tenemos es llevar la gestión de un casino tipo CASINO TYCOON.
 
-En el casino empezaras con una superficie de 15x30 casillas, y según tengas más capital`podrás ir pagando ampliaciones para ganar una hilera de casillas más.
+En el casino empezaras con una superficie de 10x20 casillas, y según tengas más capital`podrás ir pagando ampliaciones para ganar una hilera de casillas más.
 Empezarás con la sala vacía en la cual podrás poner maquinas recreativas, restaurante, bar, maquinas de cambio, etc. Para simplificar tendrás una puerta de WC y una puerta de habitaciones, en las cuales podrás invertir más dinero para hacer ampliaciones, mejorar el servicio y la limpieza.
 
 Las Personas tendrán las siguientes características:
